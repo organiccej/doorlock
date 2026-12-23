@@ -653,6 +653,22 @@
     .videos iframe { width: 100%; aspect-ratio: 9 / 16; border: 0; border-radius: 16px; background: #18181B; display: block; }
     @media (max-width: 680px) { .videos { grid-template-columns: 1fr 1fr; } .videos > :nth-child(3) { display: none; } }
   </style>
+  <style id="hook-css">
+    .hook { position: relative; display: block; overflow: hidden; background: #18181B; border-radius: 18px; aspect-ratio: 1 / 1; }
+    .hook img, .hook video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block; }
+    .hook video { opacity: 0; } .hook.on video { opacity: 1; }
+    .showcase-card .hook { position: absolute; inset: 0; border-radius: inherit; aspect-ratio: auto; }
+    .showcase-card .hook img, .showcase-card .hook video { object-position: 50% 0; }
+    .post .hook-fig { max-width: 440px; margin: 20px auto 24px; }
+    .board-list { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 260px), 1fr)); gap: 28px 22px; border-top: 0; }
+    .board-list .board-item { border: 0; padding: 0; min-width: 0; }
+    .board-list .board-link { display: block; padding: 0; background: none; }
+    .board-list .board-link:hover { background: none; } .board-list .board-link:hover .board-title { text-decoration: underline; text-underline-offset: 4px; }
+    .board-list .board-link > div { display: block; margin-top: 14px; }
+    .board-list .board-title { display: block; margin-top: 8px; white-space: normal; line-height: 1.45; }
+    .board-list .board-date { display: block; margin-top: 6px; }
+    @media (max-width: 680px) { .board-list { grid-template-columns: 1fr 1fr; gap: 24px 14px; } .board-list .board-title { font-size: 0.95rem; } .hook { border-radius: 14px; } }
+  </style>
 </head>
 <body>
   <header class="header">
@@ -684,11 +700,11 @@
   </div></div></section>
   <section class="section"><div class="container"><div class="board-card"><h2 class="sec-title" style="margin-bottom: 18px;">지역별 과정과 호환 기준</h2><ul class="board-list">
       <!-- 새 글 추가: 아래 <li>부터 </li>까지 한 줄을 복사해 이 줄 바로 밑에 붙이고 내용을 바꾸세요 -->
-      <li class="board-item"><a class="board-link" href="uijeongbu.html"><div><span class="board-tag">의정부</span><span class="board-title">의정부 비디오폰 교체, 배선부터 초인종까지</span></div><time class="board-date" datetime="2026-12-01">2026.12.01</time></a></li>
-      <li class="board-item"><a class="board-link" href="hanam.html"><div><span class="board-tag">하남</span><span class="board-title">하남 비디오폰 교체, 구형 매립형 철거 과정</span></div><time class="board-date" datetime="2026-11-22">2026.11.22</time></a></li>
-      <li class="board-item"><a class="board-link" href="mangu.html"><div><span class="board-tag">중랑구</span><span class="board-title">중랑구 망우동 비디오폰 교체 과정</span></div><time class="board-date" datetime="2026-11-22">2026.11.22</time></a></li>
-      <li class="board-item"><a class="board-link" href="sangbong-gayaville.html"><div><span class="board-tag">중랑구</span><span class="board-title">가야써니빌 비디오폰 교체 전 확인할 것</span></div><time class="board-date" datetime="2026-11-22">2026.11.22</time></a></li>
-      <li class="board-item"><a class="board-link" href="guide.html"><div><span class="board-tag">호환 기준</span><span class="board-title">비디오폰 호환표와 배선 구분법</span></div><time class="board-date" datetime="2026-11-22">2026.11.22</time></a></li>
+      <li class="board-item"><a class="board-link" href="uijeongbu.html"><span class="hook"><img src="assets/hook-uijeongbu.jpg" alt="의정부 비디오폰 교체 이거 아직 쓰세요?" loading="lazy" /><video data-src="assets/hook-uijeongbu.mp4" muted loop playsinline preload="none" aria-hidden="true" tabindex="-1"></video></span><div><span class="board-tag">의정부</span><span class="board-title">의정부 비디오폰 교체, 배선부터 초인종까지</span></div><time class="board-date" datetime="2026-12-01">2026.12.01</time></a></li>
+      <li class="board-item"><a class="board-link" href="hanam.html"><span class="hook"><img src="assets/hook-hanam.jpg" alt="하남 비디오폰 교체 벽에 이만한 구멍이?" loading="lazy" /><video data-src="assets/hook-hanam.mp4" muted loop playsinline preload="none" aria-hidden="true" tabindex="-1"></video></span><div><span class="board-tag">하남</span><span class="board-title">하남 비디오폰 교체, 구형 매립형 철거 과정</span></div><time class="board-date" datetime="2026-11-22">2026.11.22</time></a></li>
+      <li class="board-item"><a class="board-link" href="mangu.html"><span class="hook"><img src="assets/hook-mangu.jpg" alt="망우동 비디오폰 교체 선이 이렇게 많다고?" loading="lazy" /><video data-src="assets/hook-mangu.mp4" muted loop playsinline preload="none" aria-hidden="true" tabindex="-1"></video></span><div><span class="board-tag">중랑구</span><span class="board-title">중랑구 망우동 비디오폰 교체 과정</span></div><time class="board-date" datetime="2026-11-22">2026.11.22</time></a></li>
+      <li class="board-item"><a class="board-link" href="sangbong-gayaville.html"><span class="hook"><img src="assets/hook-sangbong-gayaville.jpg" alt="가야써니빌 비디오폰 우리 집엔 뭐가 맞지?" loading="lazy" /><video data-src="assets/hook-sangbong-gayaville.mp4" muted loop playsinline preload="none" aria-hidden="true" tabindex="-1"></video></span><div><span class="board-tag">중랑구</span><span class="board-title">가야써니빌 비디오폰 교체 전 확인할 것</span></div><time class="board-date" datetime="2026-11-22">2026.11.22</time></a></li>
+      <li class="board-item"><a class="board-link" href="guide.html"><span class="hook"><img src="assets/hook-guide.jpg" alt="비디오폰 호환표 아무거나 사면 안 됩니다" loading="lazy" /><video data-src="assets/hook-guide.mp4" muted loop playsinline preload="none" aria-hidden="true" tabindex="-1"></video></span><div><span class="board-tag">호환 기준</span><span class="board-title">비디오폰 호환표와 배선 구분법</span></div><time class="board-date" datetime="2026-11-22">2026.11.22</time></a></li>
   </ul><div class="hero-actions" style="margin-top: 26px;"><a class="btn-primary" href="index.html#quote">사진으로 견적 문의</a></div></div></div></section>
   </main>
   <footer>
@@ -697,5 +713,20 @@
     <p class="others" style="margin: 14px 0 0;">올댓 리페어의 다른 작업<br /><a href="https://organiccej.github.io/marble/">타일 보수</a> <a href="https://organiccej.github.io/deckstudio/">데크 수리</a> <a href="https://organiccej.github.io/">볼라드·주차 안전바</a></p>
   </footer>
   <div class="callbar"><a href="tel:010-7724-5425">전화하기</a><a href="index.html#quote">견적 문의</a></div>
+  <script id="hook-js">
+  (function () {
+    var v = document.querySelectorAll('.hook video');
+    if (!('IntersectionObserver' in window) || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    var o = new IntersectionObserver(function (es) {
+      es.forEach(function (e) {
+        var m = e.target.querySelector('video');
+        if (!e.isIntersecting) { m.pause(); return; }
+        if (!m.src) { m.src = m.getAttribute('data-src'); m.addEventListener('playing', function () { m.parentNode.classList.add('on'); }); }
+        var p = m.play(); if (p && p.catch) p.catch(function () {});
+      });
+    }, { threshold: 0.25 });
+    v.forEach(function (m) { m.muted = true; o.observe(m.parentNode); });
+  })();
+  </script>
 </body>
 </html>
